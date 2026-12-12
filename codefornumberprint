@@ -1,0 +1,174 @@
+import java.util.*;
+class one
+{
+    void run()
+    {
+        int d;
+        for(int i=1;i<=5;i++)
+        {
+            d=0;
+            for(int a=1;a<=7;a++)
+            {
+                System.out.print(" ");
+                d++;
+                if(d==4)
+                    System.out.print("*");
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class two
+{
+    void run()
+    {
+        for(int i=1;i<=5;i++)
+        {
+            for(int a=1;a<=7;a++)
+            {
+                if(i%2==1)
+                    System.out.print("*");
+                else
+                {
+                    if((a==7&&i/2==1)||(a==1&&i/2==2))
+                        System.out.print("*");
+                    System.out.print(" ");
+                }
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class three
+{
+    void run()
+    {
+        for(int i=1;i<=5;i++)
+        {
+            for(int a=1;a<=7;a++)
+            {
+                if(i%2==1)
+                    System.out.print("*");
+                else
+                {
+                    if(a%7==0)
+                        System.out.print("*");
+                    System.out.print(" ");
+                }
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class four
+{
+    void run()
+    {
+        int i=0;
+        int d=0;
+        for(int a=1;a<=5;a++)
+        {
+            for(int b=1;b<=7;b++)
+            {
+                if(i<3)
+                {
+                    if(b%2==1)
+                        i++;
+                    else
+                        System.out.print(" ");
+                    if(i==1||i==4)
+                        d=b;
+                    if(d==a)
+                        System.out.print("*");
+                }
+                if(i>3)
+                {
+                    if(b%2==1)
+                        i++;
+                    else
+                        System.out.print(" ");
+                    if(i==4)
+                    System.out.print("*");
+                }
+                else
+                    System.out.print("*");
+            }
+            System.out.println("");
+        }
+    }
+}
+
+class five
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("*      ");
+        System.out.println("****** ");
+        System.out.println("     * ");
+        System.out.println("****** ");
+    }
+}
+
+class six
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("*      ");
+        System.out.println("****** ");
+        System.out.println("*    * ");
+        System.out.println("****** ");
+    }
+}
+
+class seven
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("     * ");
+        System.out.println("     * ");
+        System.out.println("     * ");
+        System.out.println("     * ");
+    }
+}
+
+class eight
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("*    * ");
+        System.out.println("****** ");
+        System.out.println("*    * ");
+        System.out.println("****** ");
+    }
+}
+
+class nine
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("*    * ");
+        System.out.println("****** ");
+        System.out.println("     * ");
+        System.out.println("****** ");
+    }
+}
+
+class zero
+{
+    void run()
+    {
+        System.out.println("****** ");
+        System.out.println("*    * ");
+        System.out.println("*    * ");
+        System.out.println("*    * ");
+        System.out.println("****** ");
+    }
+}
